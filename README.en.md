@@ -1,3 +1,10 @@
+
+> [!NOTE]
+> **Unofficial Third-Party Port / Attribution**: This repository is an unofficial Minecraft **26.3 Fabric** port maintained by **OpenRongMC**, adapted from **[Joban Client Mod (JCM)](https://github.com/DistrictOfJoban/Joban-Client-Mod)** (modified: 2026-11 / 2026-12).
+> - **Original Repository**: [https://github.com/DistrictOfJoban/Joban-Client-Mod](https://github.com/DistrictOfJoban/Joban-Client-Mod)
+> - **Original Authors**: LX86 & DistrictOfJoban Contributors
+> - **License**: Preserves the upstream **[MIT License](./LICENSE-UPSTREAM-MIT)** and original copyright notice; the OpenRongMC port distribution is published under [GNU GPL-3.0](./LICENSE).
+
 <p align="center">
   <img src="assets/JCM_logo.png" width="180px" alt="JCM Logo">
 </p>
